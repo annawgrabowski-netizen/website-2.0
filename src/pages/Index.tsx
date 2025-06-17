@@ -6,27 +6,34 @@ import { Heart, Users, Globe, Lightbulb, Target, Handshake } from "lucide-react"
 
 const Index = () => {
   return (
-    <div className="min-h-screen bg-gradient-to-br from-amber-50 via-orange-50 to-red-50">
+    <div className="min-h-screen bg-gradient-to-br from-emerald-50 via-green-50 to-teal-50">
       {/* Hero Section */}
-      <section className="relative py-20 px-4 text-center bg-gradient-to-r from-orange-900 via-red-800 to-amber-900 text-white">
+      <section className="relative py-20 px-4 text-center bg-gradient-to-r from-emerald-900 via-green-800 to-teal-900 text-white">
         <div className="absolute inset-0 bg-black/20"></div>
         <div className="relative max-w-4xl mx-auto">
           <div className="inline-flex items-center gap-2 mb-6 px-4 py-2 bg-white/10 rounded-full">
             <Globe className="w-5 h-5" />
             <span className="text-sm font-medium">Advancing Humanity Through Dignity</span>
           </div>
+          <div className="flex justify-center mb-6">
+            <img 
+              src="/lovable-uploads/1d99bc19-78e2-498d-bbd1-1d67c1908032.png" 
+              alt="Utu Impact Logo" 
+              className="w-24 h-24 object-contain"
+            />
+          </div>
           <h1 className="text-5xl md:text-6xl font-bold mb-6 leading-tight">
             Utu Impact
           </h1>
-          <p className="text-xl md:text-2xl mb-8 text-orange-100 max-w-3xl mx-auto leading-relaxed">
+          <p className="text-xl md:text-2xl mb-8 text-green-100 max-w-3xl mx-auto leading-relaxed">
             A female-led consultancy rooted in the values of dignity (<em>utu</em>), community resilience, 
             and human-centered solutions for displaced communities across East Africa and the Horn.
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
-            <Button size="lg" className="bg-amber-600 hover:bg-amber-700 text-white px-8 py-3">
+            <Button size="lg" className="bg-teal-600 hover:bg-teal-700 text-white px-8 py-3">
               Learn About Our Work
             </Button>
-            <Button size="lg" variant="outline" className="border-white text-white hover:bg-white hover:text-orange-900 px-8 py-3">
+            <Button size="lg" variant="outline" className="border-white text-white hover:bg-white hover:text-green-900 px-8 py-3">
               Partner With Us
             </Button>
           </div>
@@ -37,7 +44,7 @@ const Index = () => {
       <section className="py-20 px-4">
         <div className="max-w-6xl mx-auto">
           <div className="text-center mb-16">
-            <Badge className="mb-4 bg-orange-100 text-orange-800 hover:bg-orange-200">
+            <Badge className="mb-4 bg-green-100 text-green-800 hover:bg-green-200">
               🌍 Who We Are
             </Badge>
             <h2 className="text-4xl font-bold text-gray-900 mb-6">Rooted in Humanity</h2>
@@ -67,30 +74,30 @@ const Index = () => {
               </div>
             </div>
             
-            <Card className="bg-gradient-to-br from-orange-50 to-amber-50 border-orange-200">
+            <Card className="bg-gradient-to-br from-green-50 to-teal-50 border-green-200">
               <CardHeader>
-                <CardTitle className="flex items-center gap-2 text-orange-900">
-                  <Heart className="w-6 h-6 text-orange-600" />
+                <CardTitle className="flex items-center gap-2 text-green-900">
+                  <Heart className="w-6 h-6 text-green-600" />
                   Our Foundation
                 </CardTitle>
               </CardHeader>
               <CardContent className="space-y-4">
                 <div className="flex items-start gap-3">
-                  <Users className="w-5 h-5 text-orange-600 mt-0.5" />
+                  <Users className="w-5 h-5 text-green-600 mt-0.5" />
                   <div>
                     <h4 className="font-semibold text-gray-900">Lived Experience</h4>
                     <p className="text-sm text-gray-600">Centering refugee voices and community wisdom</p>
                   </div>
                 </div>
                 <div className="flex items-start gap-3">
-                  <Target className="w-5 h-5 text-orange-600 mt-0.5" />
+                  <Target className="w-5 h-5 text-green-600 mt-0.5" />
                   <div>
                     <h4 className="font-semibold text-gray-900">Evidence-Based Practice</h4>
                     <p className="text-sm text-gray-600">Grounded in research and proven methodologies</p>
                   </div>
                 </div>
                 <div className="flex items-start gap-3">
-                  <Handshake className="w-5 h-5 text-orange-600 mt-0.5" />
+                  <Handshake className="w-5 h-5 text-green-600 mt-0.5" />
                   <div>
                     <h4 className="font-semibold text-gray-900">Inclusive Development</h4>
                     <p className="text-sm text-gray-600">Fostering refugee resiliency and wellbeing</p>
@@ -106,7 +113,7 @@ const Index = () => {
       <section className="py-20 px-4 bg-white">
         <div className="max-w-6xl mx-auto">
           <div className="text-center mb-16">
-            <Badge className="mb-4 bg-red-100 text-red-800 hover:bg-red-200">
+            <Badge className="mb-4 bg-teal-100 text-teal-800 hover:bg-teal-200">
               🛠️ What We Do
             </Badge>
             <h2 className="text-4xl font-bold text-gray-900 mb-6">Our Services</h2>
@@ -116,7 +123,7 @@ const Index = () => {
           </div>
 
           <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
-            <Card className="hover:shadow-lg transition-shadow duration-300 border-l-4 border-l-orange-500">
+            <Card className="hover:shadow-lg transition-shadow duration-300 border-l-4 border-l-green-500">
               <CardHeader>
                 <CardTitle className="text-lg">Strategic Program Design & Evaluation</CardTitle>
               </CardHeader>
@@ -128,7 +135,7 @@ const Index = () => {
               </CardContent>
             </Card>
 
-            <Card className="hover:shadow-lg transition-shadow duration-300 border-l-4 border-l-red-500">
+            <Card className="hover:shadow-lg transition-shadow duration-300 border-l-4 border-l-emerald-500">
               <CardHeader>
                 <CardTitle className="text-lg">Mental Health & Psychosocial Support</CardTitle>
               </CardHeader>
@@ -140,7 +147,7 @@ const Index = () => {
               </CardContent>
             </Card>
 
-            <Card className="hover:shadow-lg transition-shadow duration-300 border-l-4 border-l-amber-500">
+            <Card className="hover:shadow-lg transition-shadow duration-300 border-l-4 border-l-teal-500">
               <CardHeader>
                 <CardTitle className="text-lg">Resource Mobilization & Fundraising</CardTitle>
               </CardHeader>
@@ -152,7 +159,7 @@ const Index = () => {
               </CardContent>
             </Card>
 
-            <Card className="hover:shadow-lg transition-shadow duration-300 border-l-4 border-l-orange-600">
+            <Card className="hover:shadow-lg transition-shadow duration-300 border-l-4 border-l-green-600">
               <CardHeader>
                 <CardTitle className="text-lg">Advocacy & Durable Solutions</CardTitle>
               </CardHeader>
@@ -164,7 +171,7 @@ const Index = () => {
               </CardContent>
             </Card>
 
-            <Card className="hover:shadow-lg transition-shadow duration-300 border-l-4 border-l-red-600">
+            <Card className="hover:shadow-lg transition-shadow duration-300 border-l-4 border-l-emerald-600">
               <CardHeader>
                 <CardTitle className="text-lg">Participatory Research & Engagement</CardTitle>
               </CardHeader>
@@ -176,7 +183,7 @@ const Index = () => {
               </CardContent>
             </Card>
 
-            <Card className="hover:shadow-lg transition-shadow duration-300 border-l-4 border-l-amber-600">
+            <Card className="hover:shadow-lg transition-shadow duration-300 border-l-4 border-l-teal-600">
               <CardHeader>
                 <CardTitle className="text-lg">Facilitation & Learning</CardTitle>
               </CardHeader>
@@ -192,10 +199,10 @@ const Index = () => {
       </section>
 
       {/* Utu Impact in Action Section */}
-      <section className="py-20 px-4 bg-gradient-to-br from-orange-50 to-amber-50">
+      <section className="py-20 px-4 bg-gradient-to-br from-green-50 to-teal-50">
         <div className="max-w-6xl mx-auto">
           <div className="text-center mb-16">
-            <Badge className="mb-4 bg-amber-100 text-amber-800 hover:bg-amber-200">
+            <Badge className="mb-4 bg-teal-100 text-teal-800 hover:bg-teal-200">
               🧭 Utu Impact in Action
             </Badge>
             <h2 className="text-4xl font-bold text-gray-900 mb-6">Our Impact</h2>
@@ -208,8 +215,8 @@ const Index = () => {
             <Card className="bg-white/70 backdrop-blur-sm hover:bg-white/90 transition-all duration-300">
               <CardHeader>
                 <div className="flex items-center justify-between">
-                  <CardTitle className="text-orange-900">UNHCR & Local NGOs (Kenya)</CardTitle>
-                  <Badge variant="outline" className="border-orange-300 text-orange-700">Research</Badge>
+                  <CardTitle className="text-green-900">UNHCR & Local NGOs (Kenya)</CardTitle>
+                  <Badge variant="outline" className="border-green-300 text-green-700">Research</Badge>
                 </div>
               </CardHeader>
               <CardContent>
@@ -223,8 +230,8 @@ const Index = () => {
             <Card className="bg-white/70 backdrop-blur-sm hover:bg-white/90 transition-all duration-300">
               <CardHeader>
                 <div className="flex items-center justify-between">
-                  <CardTitle className="text-orange-900">Resettlement Support Center (East Africa)</CardTitle>
-                  <Badge variant="outline" className="border-orange-300 text-orange-700">Durable Solutions</Badge>
+                  <CardTitle className="text-green-900">Resettlement Support Center (East Africa)</CardTitle>
+                  <Badge variant="outline" className="border-green-300 text-green-700">Durable Solutions</Badge>
                 </div>
               </CardHeader>
               <CardContent>
@@ -238,8 +245,8 @@ const Index = () => {
             <Card className="bg-white/70 backdrop-blur-sm hover:bg-white/90 transition-all duration-300">
               <CardHeader>
                 <div className="flex items-center justify-between">
-                  <CardTitle className="text-orange-900">Community Healing Workshops (Canada & Sweden)</CardTitle>
-                  <Badge variant="outline" className="border-orange-300 text-orange-700">MHPSS</Badge>
+                  <CardTitle className="text-green-900">Community Healing Workshops (Canada & Sweden)</CardTitle>
+                  <Badge variant="outline" className="border-green-300 text-green-700">MHPSS</Badge>
                 </div>
               </CardHeader>
               <CardContent>
@@ -253,8 +260,8 @@ const Index = () => {
             <Card className="bg-white/70 backdrop-blur-sm hover:bg-white/90 transition-all duration-300">
               <CardHeader>
                 <div className="flex items-center justify-between">
-                  <CardTitle className="text-orange-900">Resource Mobilization for Refugee-Led Initiatives</CardTitle>
-                  <Badge variant="outline" className="border-orange-300 text-orange-700">Capacity Building</Badge>
+                  <CardTitle className="text-green-900">Resource Mobilization for Refugee-Led Initiatives</CardTitle>
+                  <Badge variant="outline" className="border-green-300 text-green-700">Capacity Building</Badge>
                 </div>
               </CardHeader>
               <CardContent>
@@ -268,8 +275,8 @@ const Index = () => {
             <Card className="bg-white/70 backdrop-blur-sm hover:bg-white/90 transition-all duration-300">
               <CardHeader>
                 <div className="flex items-center justify-between">
-                  <CardTitle className="text-orange-900">Youth Empowerment Programming (Sweden & Kenya)</CardTitle>
-                  <Badge variant="outline" className="border-orange-300 text-orange-700">Youth Development</Badge>
+                  <CardTitle className="text-green-900">Youth Empowerment Programming (Sweden & Kenya)</CardTitle>
+                  <Badge variant="outline" className="border-green-300 text-green-700">Youth Development</Badge>
                 </div>
               </CardHeader>
               <CardContent>
@@ -284,18 +291,18 @@ const Index = () => {
       </section>
 
       {/* Contact/CTA Section */}
-      <section className="py-20 px-4 bg-gradient-to-r from-orange-900 via-red-800 to-amber-900 text-white">
+      <section className="py-20 px-4 bg-gradient-to-r from-emerald-900 via-green-800 to-teal-900 text-white">
         <div className="max-w-4xl mx-auto text-center">
           <h2 className="text-4xl font-bold mb-6">Ready to Create Impact Together?</h2>
-          <p className="text-xl mb-8 text-orange-100 max-w-2xl mx-auto">
+          <p className="text-xl mb-8 text-green-100 max-w-2xl mx-auto">
             Let's work together to design compassionate, ethical, and context-sensitive solutions 
             that center dignity and human resilience.
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
-            <Button size="lg" className="bg-white text-orange-900 hover:bg-orange-50 px-8 py-3">
+            <Button size="lg" className="bg-white text-green-900 hover:bg-green-50 px-8 py-3">
               Start a Conversation
             </Button>
-            <Button size="lg" variant="outline" className="border-white text-white hover:bg-white hover:text-orange-900 px-8 py-3">
+            <Button size="lg" variant="outline" className="border-white text-white hover:bg-white hover:text-green-900 px-8 py-3">
               Learn More About Utu
             </Button>
           </div>
@@ -305,8 +312,12 @@ const Index = () => {
       {/* Footer */}
       <footer className="py-12 px-4 bg-gray-900 text-gray-300">
         <div className="max-w-6xl mx-auto text-center">
-          <div className="flex items-center justify-center gap-2 mb-4">
-            <Globe className="w-6 h-6 text-orange-400" />
+          <div className="flex items-center justify-center gap-3 mb-4">
+            <img 
+              src="/lovable-uploads/1d99bc19-78e2-498d-bbd1-1d67c1908032.png" 
+              alt="Utu Impact Logo" 
+              className="w-8 h-8 object-contain"
+            />
             <h3 className="text-2xl font-bold text-white">Utu Impact</h3>
           </div>
           <p className="mb-6 max-w-2xl mx-auto">
