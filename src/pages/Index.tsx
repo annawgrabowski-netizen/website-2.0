@@ -1,4 +1,3 @@
-
 import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
@@ -23,7 +22,7 @@ const Index = () => {
             />
           </div>
           <h1 className="text-5xl md:text-6xl font-bold mb-6 leading-tight">
-            Utu Impact
+            Utu Impact Consulting
           </h1>
           <p className="text-xl md:text-2xl mb-8 text-green-100 max-w-3xl mx-auto leading-relaxed">
             A female-led consultancy rooted in the values of dignity (<em>utu</em>), community resilience, 
@@ -318,7 +317,7 @@ const Index = () => {
               alt="Utu Impact Logo" 
               className="w-8 h-8 object-contain"
             />
-            <h3 className="text-2xl font-bold text-white">Utu Impact</h3>
+            <h3 className="text-2xl font-bold text-white">Utu Impact Consulting</h3>
           </div>
           <p className="mb-6 max-w-2xl mx-auto">
             Advancing humanity through dignity, community resilience, and human-centered solutions 
