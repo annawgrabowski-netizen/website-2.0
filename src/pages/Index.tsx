@@ -2,32 +2,32 @@
 import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
-import { Heart, Users, Globe, Lightbulb, Target, Handshake, BookOpen, Briefcase, Megaphone, GraduationCap, Wrench } from "lucide-react";
+import { Heart, Users, Globe, Lightbulb, Target, Handshake, BookOpen, Briefcase, Award, TrendingUp } from "lucide-react";
 
 const Index = () => {
   return (
-    <div className="min-h-screen bg-gray-50">
+    <div className="min-h-screen bg-amber-50">
       {/* Hero Section */}
-      <section className="relative py-20 px-4 text-center bg-gradient-to-r from-slate-800 via-slate-700 to-slate-900 text-white">
+      <section className="relative py-20 px-4 text-center bg-gradient-to-r from-amber-600 via-orange-500 to-red-500 text-white">
         <div className="absolute inset-0 bg-black/10"></div>
         <div className="relative max-w-4xl mx-auto">
           <div className="inline-flex items-center gap-2 mb-6 px-4 py-2 bg-white/10 rounded-full">
             <Globe className="w-5 h-5" />
-            <span className="text-sm font-medium">Empowering Communities Through Development</span>
+            <span className="text-sm font-medium">Transforming Communities</span>
           </div>
           <h1 className="text-5xl md:text-6xl font-bold mb-6 leading-tight">
-            Horn of Africa Consulting
+            Utu Impact
           </h1>
-          <p className="text-xl md:text-2xl mb-8 text-gray-200 max-w-3xl mx-auto leading-relaxed">
-            A specialized consultancy dedicated to empowering communities across the Horn of Africa through 
+          <p className="text-xl md:text-2xl mb-8 text-amber-100 max-w-3xl mx-auto leading-relaxed">
+            A specialized consultancy dedicated to empowering communities through 
             comprehensive project management, advocacy, education, and vocational training programs.
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
-            <Button size="lg" className="bg-slate-600 hover:bg-slate-700 text-white px-8 py-3">
-              Explore Our Services
+            <Button size="lg" className="bg-amber-700 hover:bg-amber-800 text-white px-8 py-3">
+              Explore Our Work
             </Button>
-            <Button size="lg" variant="outline" className="border-white text-white hover:bg-white hover:text-slate-900 px-8 py-3">
-              Partner With Us
+            <Button size="lg" variant="outline" className="border-white text-white hover:bg-white hover:text-amber-900 px-8 py-3">
+              Get Involved
             </Button>
           </div>
         </div>
@@ -37,13 +37,13 @@ const Index = () => {
       <section className="py-20 px-4 bg-white">
         <div className="max-w-6xl mx-auto">
           <div className="text-center mb-16">
-            <Badge className="mb-4 bg-slate-100 text-slate-800 hover:bg-slate-200">
+            <Badge className="mb-4 bg-amber-100 text-amber-800 hover:bg-amber-200">
               🌍 Who We Are
             </Badge>
-            <h2 className="text-4xl font-bold text-slate-900 mb-6">Committed to Community Empowerment</h2>
+            <h2 className="text-4xl font-bold text-amber-900 mb-6">Committed to Community Empowerment</h2>
             <p className="text-xl text-gray-600 max-w-3xl mx-auto leading-relaxed">
-              Horn of Africa Consulting is a specialized development consultancy focused on creating sustainable 
-              impact through community-centered solutions across the Horn of Africa region.
+              Utu Impact is a specialized development consultancy focused on creating sustainable 
+              impact through community-centered solutions across East Africa.
             </p>
           </div>
           
@@ -58,39 +58,39 @@ const Index = () => {
                 interventions are culturally appropriate, sustainable, and community-driven.
               </p>
               <div className="flex flex-wrap gap-3">
-                <Badge variant="secondary" className="text-sm bg-slate-100 text-slate-700">Community-Centered</Badge>
-                <Badge variant="secondary" className="text-sm bg-slate-100 text-slate-700">Horn of Africa Focus</Badge>
-                <Badge variant="secondary" className="text-sm bg-slate-100 text-slate-700">Sustainable Impact</Badge>
-                <Badge variant="secondary" className="text-sm bg-slate-100 text-slate-700">Local Expertise</Badge>
+                <Badge variant="secondary" className="text-sm bg-amber-100 text-amber-700">Community-Centered</Badge>
+                <Badge variant="secondary" className="text-sm bg-amber-100 text-amber-700">East Africa Focus</Badge>
+                <Badge variant="secondary" className="text-sm bg-amber-100 text-amber-700">Sustainable Impact</Badge>
+                <Badge variant="secondary" className="text-sm bg-amber-100 text-amber-700">Local Expertise</Badge>
               </div>
             </div>
             
-            <Card className="bg-gradient-to-br from-slate-50 to-gray-50 border-slate-200">
+            <Card className="bg-gradient-to-br from-amber-50 to-orange-50 border-amber-200">
               <CardHeader>
-                <CardTitle className="flex items-center gap-2 text-slate-900">
-                  <Heart className="w-6 h-6 text-slate-600" />
+                <CardTitle className="flex items-center gap-2 text-amber-900">
+                  <Heart className="w-6 h-6 text-amber-600" />
                   Our Mission
                 </CardTitle>
               </CardHeader>
               <CardContent className="space-y-4">
                 <div className="flex items-start gap-3">
-                  <Users className="w-5 h-5 text-slate-600 mt-0.5" />
+                  <Users className="w-5 h-5 text-amber-600 mt-0.5" />
                   <div>
-                    <h4 className="font-semibold text-slate-900">Community Empowerment</h4>
+                    <h4 className="font-semibold text-amber-900">Community Empowerment</h4>
                     <p className="text-sm text-gray-600">Building local capacity and fostering self-reliance</p>
                   </div>
                 </div>
                 <div className="flex items-start gap-3">
-                  <Target className="w-5 h-5 text-slate-600 mt-0.5" />
+                  <Target className="w-5 h-5 text-amber-600 mt-0.5" />
                   <div>
-                    <h4 className="font-semibold text-slate-900">Sustainable Development</h4>
+                    <h4 className="font-semibold text-amber-900">Sustainable Development</h4>
                     <p className="text-sm text-gray-600">Creating lasting positive change through strategic interventions</p>
                   </div>
                 </div>
                 <div className="flex items-start gap-3">
-                  <Handshake className="w-5 h-5 text-slate-600 mt-0.5" />
+                  <Handshake className="w-5 h-5 text-amber-600 mt-0.5" />
                   <div>
-                    <h4 className="font-semibold text-slate-900">Partnership Approach</h4>
+                    <h4 className="font-semibold text-amber-900">Partnership Approach</h4>
                     <p className="text-sm text-gray-600">Collaborating with local stakeholders and international partners</p>
                   </div>
                 </div>
@@ -100,25 +100,25 @@ const Index = () => {
         </div>
       </section>
 
-      {/* Services Section */}
-      <section className="py-20 px-4 bg-gray-50">
+      {/* What We Do Section */}
+      <section className="py-20 px-4 bg-amber-50">
         <div className="max-w-6xl mx-auto">
           <div className="text-center mb-16">
-            <Badge className="mb-4 bg-slate-100 text-slate-800 hover:bg-slate-200">
-              🛠️ Our Services
+            <Badge className="mb-4 bg-amber-100 text-amber-800 hover:bg-amber-200">
+              🛠️ What We Do
             </Badge>
-            <h2 className="text-4xl font-bold text-slate-900 mb-6">Comprehensive Development Solutions</h2>
+            <h2 className="text-4xl font-bold text-amber-900 mb-6">Comprehensive Development Solutions</h2>
             <p className="text-xl text-gray-600 max-w-3xl mx-auto">
-              Delivering integrated services that address the multifaceted challenges facing communities in the Horn of Africa
+              Delivering integrated services that address the multifaceted challenges facing communities in East Africa
             </p>
           </div>
 
           <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
-            <Card className="hover:shadow-lg transition-shadow duration-300 border-l-4 border-l-slate-600 bg-white">
+            <Card className="hover:shadow-lg transition-shadow duration-300 border-l-4 border-l-amber-600 bg-white">
               <CardHeader>
                 <div className="flex items-center gap-3 mb-2">
-                  <Briefcase className="w-6 h-6 text-slate-600" />
-                  <CardTitle className="text-lg text-slate-900">Project Management</CardTitle>
+                  <Briefcase className="w-6 h-6 text-amber-600" />
+                  <CardTitle className="text-lg text-amber-900">Project Management</CardTitle>
                 </div>
               </CardHeader>
               <CardContent>
@@ -129,11 +129,11 @@ const Index = () => {
               </CardContent>
             </Card>
 
-            <Card className="hover:shadow-lg transition-shadow duration-300 border-l-4 border-l-slate-700 bg-white">
+            <Card className="hover:shadow-lg transition-shadow duration-300 border-l-4 border-l-orange-600 bg-white">
               <CardHeader>
                 <div className="flex items-center gap-3 mb-2">
-                  <Target className="w-6 h-6 text-slate-700" />
-                  <CardTitle className="text-lg text-slate-900">Project Implementation</CardTitle>
+                  <Target className="w-6 h-6 text-orange-600" />
+                  <CardTitle className="text-lg text-amber-900">Project Implementation</CardTitle>
                 </div>
               </CardHeader>
               <CardContent>
@@ -144,11 +144,11 @@ const Index = () => {
               </CardContent>
             </Card>
 
-            <Card className="hover:shadow-lg transition-shadow duration-300 border-l-4 border-l-gray-600 bg-white">
+            <Card className="hover:shadow-lg transition-shadow duration-300 border-l-4 border-l-red-600 bg-white">
               <CardHeader>
                 <div className="flex items-center gap-3 mb-2">
-                  <Megaphone className="w-6 h-6 text-gray-600" />
-                  <CardTitle className="text-lg text-slate-900">Advocacy</CardTitle>
+                  <Lightbulb className="w-6 h-6 text-red-600" />
+                  <CardTitle className="text-lg text-amber-900">Advocacy</CardTitle>
                 </div>
               </CardHeader>
               <CardContent>
@@ -159,11 +159,11 @@ const Index = () => {
               </CardContent>
             </Card>
 
-            <Card className="hover:shadow-lg transition-shadow duration-300 border-l-4 border-l-slate-600 bg-white">
+            <Card className="hover:shadow-lg transition-shadow duration-300 border-l-4 border-l-amber-600 bg-white">
               <CardHeader>
                 <div className="flex items-center gap-3 mb-2">
-                  <BookOpen className="w-6 h-6 text-slate-600" />
-                  <CardTitle className="text-lg text-slate-900">Education Projects</CardTitle>
+                  <BookOpen className="w-6 h-6 text-amber-600" />
+                  <CardTitle className="text-lg text-amber-900">Education Projects</CardTitle>
                 </div>
               </CardHeader>
               <CardContent>
@@ -174,11 +174,11 @@ const Index = () => {
               </CardContent>
             </Card>
 
-            <Card className="hover:shadow-lg transition-shadow duration-300 border-l-4 border-l-slate-700 bg-white">
+            <Card className="hover:shadow-lg transition-shadow duration-300 border-l-4 border-l-orange-600 bg-white">
               <CardHeader>
                 <div className="flex items-center gap-3 mb-2">
-                  <Wrench className="w-6 h-6 text-slate-700" />
-                  <CardTitle className="text-lg text-slate-900">Vocational Training</CardTitle>
+                  <Users className="w-6 h-6 text-orange-600" />
+                  <CardTitle className="text-lg text-amber-900">Vocational Training</CardTitle>
                 </div>
               </CardHeader>
               <CardContent>
@@ -189,11 +189,11 @@ const Index = () => {
               </CardContent>
             </Card>
 
-            <Card className="hover:shadow-lg transition-shadow duration-300 border-l-4 border-l-gray-600 bg-white">
+            <Card className="hover:shadow-lg transition-shadow duration-300 border-l-4 border-l-red-600 bg-white">
               <CardHeader>
                 <div className="flex items-center gap-3 mb-2">
-                  <GraduationCap className="w-6 h-6 text-gray-600" />
-                  <CardTitle className="text-lg text-slate-900">Capacity Building</CardTitle>
+                  <Award className="w-6 h-6 text-red-600" />
+                  <CardTitle className="text-lg text-amber-900">Capacity Building</CardTitle>
                 </div>
               </CardHeader>
               <CardContent>
@@ -207,52 +207,52 @@ const Index = () => {
         </div>
       </section>
 
-      {/* Impact Section */}
+      {/* Utu Impact in Action Section */}
       <section className="py-20 px-4 bg-white">
         <div className="max-w-6xl mx-auto">
           <div className="text-center mb-16">
-            <Badge className="mb-4 bg-slate-100 text-slate-800 hover:bg-slate-200">
-              📈 Our Impact
+            <Badge className="mb-4 bg-amber-100 text-amber-800 hover:bg-amber-200">
+              📈 Utu Impact in Action
             </Badge>
-            <h2 className="text-4xl font-bold text-slate-900 mb-6">Creating Lasting Change</h2>
+            <h2 className="text-4xl font-bold text-amber-900 mb-6">Creating Lasting Change</h2>
             <p className="text-xl text-gray-600 max-w-3xl mx-auto">
-              Measurable outcomes and sustainable improvements across communities in the Horn of Africa
+              Measurable outcomes and sustainable improvements across communities in East Africa
             </p>
           </div>
 
           <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-8 mb-12">
-            <Card className="text-center bg-slate-50 border-slate-200">
+            <Card className="text-center bg-amber-50 border-amber-200">
               <CardHeader>
-                <CardTitle className="text-3xl font-bold text-slate-700">500+</CardTitle>
+                <CardTitle className="text-3xl font-bold text-amber-700">500+</CardTitle>
                 <CardDescription className="text-gray-600">Community Members Trained</CardDescription>
               </CardHeader>
             </Card>
-            <Card className="text-center bg-slate-50 border-slate-200">
+            <Card className="text-center bg-amber-50 border-amber-200">
               <CardHeader>
-                <CardTitle className="text-3xl font-bold text-slate-700">25+</CardTitle>
+                <CardTitle className="text-3xl font-bold text-amber-700">25+</CardTitle>
                 <CardDescription className="text-gray-600">Projects Implemented</CardDescription>
               </CardHeader>
             </Card>
-            <Card className="text-center bg-slate-50 border-slate-200">
+            <Card className="text-center bg-amber-50 border-amber-200">
               <CardHeader>
-                <CardTitle className="text-3xl font-bold text-slate-700">15+</CardTitle>
+                <CardTitle className="text-3xl font-bold text-amber-700">15+</CardTitle>
                 <CardDescription className="text-gray-600">Partner Organizations</CardDescription>
               </CardHeader>
             </Card>
-            <Card className="text-center bg-slate-50 border-slate-200">
+            <Card className="text-center bg-amber-50 border-amber-200">
               <CardHeader>
-                <CardTitle className="text-3xl font-bold text-slate-700">8</CardTitle>
+                <CardTitle className="text-3xl font-bold text-amber-700">8</CardTitle>
                 <CardDescription className="text-gray-600">Countries Served</CardDescription>
               </CardHeader>
             </Card>
           </div>
 
           <div className="space-y-8">
-            <Card className="bg-slate-50 border-slate-200 hover:shadow-md transition-all duration-300">
+            <Card className="bg-amber-50 border-amber-200 hover:shadow-md transition-all duration-300">
               <CardHeader>
                 <div className="flex items-center justify-between">
-                  <CardTitle className="text-slate-900">Educational Infrastructure Development</CardTitle>
-                  <Badge variant="outline" className="border-slate-300 text-slate-700">Education</Badge>
+                  <CardTitle className="text-amber-900">Educational Infrastructure Development</CardTitle>
+                  <Badge variant="outline" className="border-amber-300 text-amber-700">Education</Badge>
                 </div>
               </CardHeader>
               <CardContent>
@@ -263,11 +263,11 @@ const Index = () => {
               </CardContent>
             </Card>
 
-            <Card className="bg-slate-50 border-slate-200 hover:shadow-md transition-all duration-300">
+            <Card className="bg-amber-50 border-amber-200 hover:shadow-md transition-all duration-300">
               <CardHeader>
                 <div className="flex items-center justify-between">
-                  <CardTitle className="text-slate-900">Women's Economic Empowerment Initiative</CardTitle>
-                  <Badge variant="outline" className="border-slate-300 text-slate-700">Vocational Training</Badge>
+                  <CardTitle className="text-amber-900">Women's Economic Empowerment Initiative</CardTitle>
+                  <Badge variant="outline" className="border-amber-300 text-amber-700">Vocational Training</Badge>
                 </div>
               </CardHeader>
               <CardContent>
@@ -278,11 +278,11 @@ const Index = () => {
               </CardContent>
             </Card>
 
-            <Card className="bg-slate-50 border-slate-200 hover:shadow-md transition-all duration-300">
+            <Card className="bg-amber-50 border-amber-200 hover:shadow-md transition-all duration-300">
               <CardHeader>
                 <div className="flex items-center justify-between">
-                  <CardTitle className="text-slate-900">Community Health Advocacy Program</CardTitle>
-                  <Badge variant="outline" className="border-slate-300 text-slate-700">Advocacy</Badge>
+                  <CardTitle className="text-amber-900">Community Health Advocacy Program</CardTitle>
+                  <Badge variant="outline" className="border-amber-300 text-amber-700">Advocacy</Badge>
                 </div>
               </CardHeader>
               <CardContent>
@@ -297,18 +297,18 @@ const Index = () => {
       </section>
 
       {/* Contact/CTA Section */}
-      <section className="py-20 px-4 bg-gradient-to-r from-slate-800 via-slate-700 to-slate-900 text-white">
+      <section className="py-20 px-4 bg-gradient-to-r from-amber-600 via-orange-500 to-red-500 text-white">
         <div className="max-w-4xl mx-auto text-center">
           <h2 className="text-4xl font-bold mb-6">Ready to Make an Impact?</h2>
-          <p className="text-xl mb-8 text-gray-200 max-w-2xl mx-auto">
-            Partner with us to create sustainable change and empower communities across the Horn of Africa. 
+          <p className="text-xl mb-8 text-amber-100 max-w-2xl mx-auto">
+            Partner with us to create sustainable change and empower communities across East Africa. 
             Together, we can build a brighter future.
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
-            <Button size="lg" className="bg-white text-slate-900 hover:bg-gray-100 px-8 py-3">
+            <Button size="lg" className="bg-white text-amber-900 hover:bg-amber-100 px-8 py-3">
               Start a Partnership
             </Button>
-            <Button size="lg" variant="outline" className="border-white text-white hover:bg-white hover:text-slate-900 px-8 py-3">
+            <Button size="lg" variant="outline" className="border-white text-white hover:bg-white hover:text-amber-900 px-8 py-3">
               Learn More
             </Button>
           </div>
@@ -316,19 +316,19 @@ const Index = () => {
       </section>
 
       {/* Footer */}
-      <footer className="py-12 px-4 bg-slate-900 text-gray-300">
+      <footer className="py-12 px-4 bg-amber-900 text-amber-100">
         <div className="max-w-6xl mx-auto text-center">
           <div className="flex items-center justify-center gap-3 mb-4">
-            <Globe className="w-8 h-8 text-slate-400" />
-            <h3 className="text-2xl font-bold text-white">Horn of Africa Consulting</h3>
+            <Globe className="w-8 h-8 text-amber-400" />
+            <h3 className="text-2xl font-bold text-white">Utu Impact</h3>
           </div>
           <p className="mb-6 max-w-2xl mx-auto">
             Empowering communities through comprehensive development solutions, advocacy, education, 
-            and vocational training across the Horn of Africa.
+            and vocational training across East Africa.
           </p>
-          <div className="border-t border-slate-700 pt-6">
-            <p className="text-sm text-gray-400">
-              © 2024 Horn of Africa Consulting. Building sustainable futures through community empowerment.
+          <div className="border-t border-amber-700 pt-6">
+            <p className="text-sm text-amber-300">
+              © 2024 Utu Impact. Building sustainable futures through community empowerment.
             </p>
           </div>
         </div>
