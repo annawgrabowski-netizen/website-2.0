@@ -75,6 +75,16 @@ const Index = () => {
                 engagement, we partner with NGOs, UN agencies, governments, and grassroots actors to bridge gaps 
                 between vision and implementation.
               </p>
+              <p className="text-lg text-gray-700 leading-relaxed">
+                The Utu Impact team brings together over 20 years of combined experience in international development, 
+                refugee programming, mental health, and community-based advocacy. Our team includes experts in project 
+                management, monitoring, evaluation, accountability, and learning (MEAL), durable solutions, and advisory 
+                services. With a strong footprint in the Horn of Africa and East Africa, and additional experience 
+                across Europe and North America, the team is known for its ability to lead diverse initiatives, build 
+                consensus among stakeholders, and design human-centered programs that foster resilience, dignity, and 
+                impact. Utu Impact also collaborates with a dynamic network of refugee leaders, technical consultants, 
+                and grassroots practitioners to deliver context-responsive, equity-driven solutions.
+              </p>
               <div className="flex flex-wrap gap-3">
                 <Badge variant="secondary" className="text-sm">15+ Years Experience</Badge>
                 <Badge variant="secondary" className="text-sm">East Africa & Horn</Badge>
