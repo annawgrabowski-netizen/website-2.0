@@ -51,16 +51,6 @@ const Index = () => {
               "Utu" — the Swahili word for humanity — represents our core philosophy: advancing compassionate, 
               ethical, and context-sensitive solutions for displaced communities.
             </p>
-            <p className="text-lg text-gray-700 max-w-4xl mx-auto leading-relaxed">
-              The Utu Impact team brings together over 20 years of combined experience in international development, 
-              refugee programming, mental health, and community-based advocacy. Our team includes experts in project 
-              management, monitoring, evaluation, accountability, and learning (MEAL), durable solutions, and advisory 
-              services. With a strong footprint in the Horn of Africa and East Africa, and additional experience 
-              across Europe and North America, the team is known for its ability to lead diverse initiatives, build 
-              consensus among stakeholders, and design human-centered programs that foster resilience, dignity, and 
-              impact. Utu Impact also collaborates with a dynamic network of refugee leaders, technical consultants, 
-              and grassroots practitioners to deliver context-responsive, equity-driven solutions.
-            </p>
           </div>
           
           <div className="grid md:grid-cols-2 gap-12 items-center">
