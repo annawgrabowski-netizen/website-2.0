@@ -2,7 +2,7 @@
 import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
-import { Heart, Users, Globe, Lightbulb, Target, Handshake } from "lucide-react";
+import { Heart, Users, Globe, Lightbulb, Target, Handshake, FileText, Settings } from "lucide-react";
 
 const Index = () => {
   return (
@@ -191,6 +191,36 @@ const Index = () => {
                 <p className="text-gray-600 text-sm leading-relaxed">
                   Expert facilitation incorporating trauma-informed, decolonial, and adult learning 
                   principles to create safe, generative spaces for collective insight.
+                </p>
+              </CardContent>
+            </Card>
+
+            <Card className="hover:shadow-lg transition-shadow duration-300 border-l-4 border-l-green-500">
+              <CardHeader>
+                <CardTitle className="flex items-center gap-2 text-lg">
+                  <FileText className="w-5 h-5" />
+                  MEAL (Monitoring, Evaluation, Accountability & Learning)
+                </CardTitle>
+              </CardHeader>
+              <CardContent>
+                <p className="text-gray-600 text-sm leading-relaxed">
+                  Comprehensive MEAL frameworks that ensure accountability to affected populations, 
+                  evidence-based decision making, and continuous learning for program improvement.
+                </p>
+              </CardContent>
+            </Card>
+
+            <Card className="hover:shadow-lg transition-shadow duration-300 border-l-4 border-l-emerald-500">
+              <CardHeader>
+                <CardTitle className="flex items-center gap-2 text-lg">
+                  <Settings className="w-5 h-5" />
+                  Program Implementation
+                </CardTitle>
+              </CardHeader>
+              <CardContent>
+                <p className="text-gray-600 text-sm leading-relaxed">
+                  End-to-end program implementation support, from operational planning and team coordination 
+                  to quality assurance and stakeholder management across humanitarian contexts.
                 </p>
               </CardContent>
             </Card>
