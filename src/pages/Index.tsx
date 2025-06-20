@@ -1,3 +1,4 @@
+
 import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
@@ -254,7 +255,7 @@ const Index = () => {
             <Card className="bg-white/70 backdrop-blur-sm hover:bg-white/90 transition-all duration-300">
               <CardHeader>
                 <div className="flex items-center justify-between">
-                  <CardTitle className="text-green-900">UNHCR & Local NGOs (Kenya)</CardTitle>
+                  <CardTitle className="text-green-900">Local NGOs (Kenya)</CardTitle>
                   <Badge variant="outline" className="border-green-300 text-green-700">Research</Badge>
                 </div>
               </CardHeader>
