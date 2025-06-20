@@ -194,18 +194,6 @@ const Index = () => {
               </CardContent>
             </Card>
 
-            <Card className="hover:shadow-lg transition-shadow duration-300 border-l-4 border-l-green-600">
-              <CardHeader>
-                <CardTitle className="text-lg">Advocacy & Durable Solutions</CardTitle>
-              </CardHeader>
-              <CardContent>
-                <p className="text-gray-600 text-sm leading-relaxed">
-                  Policy research, capacity building, and advocacy support for local integration, 
-                  voluntary return, resettlement, and inclusion pathways.
-                </p>
-              </CardContent>
-            </Card>
-
             <Card className="hover:shadow-lg transition-shadow duration-300 border-l-4 border-l-emerald-600">
               <CardHeader>
                 <CardTitle className="text-lg">Participatory Research & Engagement</CardTitle>
@@ -220,7 +208,7 @@ const Index = () => {
 
             <Card className="hover:shadow-lg transition-shadow duration-300 border-l-4 border-l-teal-600">
               <CardHeader>
-                <CardTitle className="text-lg">Facilitation & Learning</CardTitle>
+                <CardTitle className="text-lg">Capacity Building</CardTitle>
               </CardHeader>
               <CardContent>
                 <p className="text-gray-600 text-sm leading-relaxed">
@@ -241,21 +229,6 @@ const Index = () => {
                 <p className="text-gray-600 text-sm leading-relaxed">
                   Comprehensive MEAL frameworks that ensure accountability to affected populations, 
                   evidence-based decision making, and continuous learning for program improvement.
-                </p>
-              </CardContent>
-            </Card>
-
-            <Card className="hover:shadow-lg transition-shadow duration-300 border-l-4 border-l-emerald-500">
-              <CardHeader>
-                <CardTitle className="flex items-center gap-2 text-lg">
-                  <Settings className="w-5 h-5" />
-                  Program Implementation
-                </CardTitle>
-              </CardHeader>
-              <CardContent>
-                <p className="text-gray-600 text-sm leading-relaxed">
-                  End-to-end program implementation support, from operational planning and team coordination 
-                  to quality assurance and stakeholder management across humanitarian contexts.
                 </p>
               </CardContent>
             </Card>
