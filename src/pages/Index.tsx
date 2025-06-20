@@ -1,10 +1,20 @@
-
 import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
 import { Heart, Users, Globe, Lightbulb, Target, Handshake, FileText, Settings } from "lucide-react";
 
 const Index = () => {
+  const scrollToImpactSection = () => {
+    const impactSection = document.getElementById('our-impact');
+    if (impactSection) {
+      impactSection.scrollIntoView({ behavior: 'smooth' });
+    }
+  };
+
+  const openEmailClient = () => {
+    window.location.href = 'mailto:hello@utuimpact.com';
+  };
+
   return (
     <div className="min-h-screen bg-gradient-to-br from-emerald-50 via-green-50 to-teal-50">
       {/* Hero Section */}
@@ -36,10 +46,19 @@ const Index = () => {
             and human-centered solutions for displaced communities across East Africa and the Horn.
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
-            <Button size="lg" className="bg-green-600 hover:bg-green-700 text-white px-8 py-3">
+            <Button 
+              size="lg" 
+              className="bg-green-600 hover:bg-green-700 text-white px-8 py-3"
+              onClick={scrollToImpactSection}
+            >
               Learn About Our Work
             </Button>
-            <Button size="lg" variant="outline" className="border-white text-white hover:bg-white hover:text-yellow-900 px-8 py-3">
+            <Button 
+              size="lg" 
+              variant="outline" 
+              className="border-white text-white hover:bg-white hover:text-yellow-900 px-8 py-3"
+              onClick={openEmailClient}
+            >
               Partner With Us
             </Button>
           </div>
@@ -245,7 +264,7 @@ const Index = () => {
       </section>
 
       {/* Utu Impact in Action Section */}
-      <section className="py-20 px-4 bg-gradient-to-br from-green-50 to-teal-50">
+      <section id="our-impact" className="py-20 px-4 bg-gradient-to-br from-green-50 to-teal-50">
         <div className="max-w-6xl mx-auto">
           <div className="text-center mb-16">
             <Badge className="mb-4 bg-teal-100 text-teal-800 hover:bg-teal-200">
