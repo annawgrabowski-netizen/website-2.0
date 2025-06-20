@@ -1,4 +1,3 @@
-
 import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
@@ -199,7 +198,7 @@ const Index = () => {
               </CardHeader>
               <CardContent>
                 <p className="text-gray-600 text-sm leading-relaxed">
-                  Expert facilitation incorporating trauma-informed, decolonial, and adult learning 
+                  Expert facilitation incorporating trauma-informed, decolonial, and adult, children, and youth tailored learning 
                   principles to create safe, generative spaces for collective insight.
                 </p>
               </CardContent>
