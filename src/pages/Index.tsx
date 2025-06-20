@@ -1,3 +1,4 @@
+
 import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
@@ -7,9 +8,15 @@ const Index = () => {
   return (
     <div className="min-h-screen bg-gradient-to-br from-emerald-50 via-green-50 to-teal-50">
       {/* Hero Section */}
-      <section className="relative py-20 px-4 text-center bg-gradient-to-r from-emerald-900 via-green-800 to-teal-900 text-white">
-        <div className="absolute inset-0 bg-black/20"></div>
-        <div className="relative max-w-4xl mx-auto">
+      <section className="relative py-20 px-4 text-center bg-gradient-to-r from-yellow-800 via-yellow-700 to-green-800 text-white overflow-hidden">
+        <div 
+          className="absolute inset-0 bg-cover bg-center bg-no-repeat opacity-40"
+          style={{
+            backgroundImage: `url('/lovable-uploads/00f9c8cc-8b9a-4287-8bd1-9abd9b4105fd.png')`
+          }}
+        ></div>
+        <div className="absolute inset-0 bg-gradient-to-r from-yellow-900/60 via-yellow-800/50 to-green-900/60"></div>
+        <div className="relative max-w-4xl mx-auto z-10">
           <div className="inline-flex items-center gap-2 mb-6 px-4 py-2 bg-white/10 rounded-full">
             <Globe className="w-5 h-5" />
             <span className="text-sm font-medium">Advancing Humanity Through Dignity</span>
@@ -24,15 +31,15 @@ const Index = () => {
           <h1 className="text-5xl md:text-6xl font-bold mb-6 leading-tight">
             Utu Impact
           </h1>
-          <p className="text-xl md:text-2xl mb-8 text-green-100 max-w-3xl mx-auto leading-relaxed">
+          <p className="text-xl md:text-2xl mb-8 text-yellow-100 max-w-3xl mx-auto leading-relaxed">
             A female-led consultancy rooted in the values of dignity (<em>utu</em>), community resilience, 
             and human-centered solutions for displaced communities across East Africa and the Horn.
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
-            <Button size="lg" className="bg-teal-600 hover:bg-teal-700 text-white px-8 py-3">
+            <Button size="lg" className="bg-green-600 hover:bg-green-700 text-white px-8 py-3">
               Learn About Our Work
             </Button>
-            <Button size="lg" variant="outline" className="border-white text-white hover:bg-white hover:text-green-900 px-8 py-3">
+            <Button size="lg" variant="outline" className="border-white text-white hover:bg-white hover:text-yellow-900 px-8 py-3">
               Partner With Us
             </Button>
           </div>
