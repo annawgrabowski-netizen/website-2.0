@@ -21,13 +21,13 @@ const Index = () => {
       <nav className="fixed top-0 w-full bg-white/95 backdrop-blur-sm border-b border-gray-100 z-50">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="flex justify-between items-center h-16">
-            <div className="flex items-center gap-3">
+            <div className="flex items-center gap-4">
               <img 
                 src="/lovable-uploads/1d99bc19-78e2-498d-bbd1-1d67c1908032.png" 
                 alt="Utu Impact Logo" 
-                className="w-8 h-8 object-contain"
+                className="w-12 h-12 object-contain"
               />
-              <span className="text-xl font-medium text-gray-900">Utu Impact</span>
+              <span className="text-2xl font-medium text-gray-900">Utu Impact</span>
             </div>
             <div className="hidden md:flex items-center space-x-8">
               <a href="#about" className="text-gray-600 hover:text-gray-900 transition-colors">About</a>
@@ -35,7 +35,7 @@ const Index = () => {
               <a href="#our-impact" className="text-gray-600 hover:text-gray-900 transition-colors">Impact</a>
               <Button 
                 size="sm" 
-                className="bg-amber-600 hover:bg-amber-700 text-white"
+                className="bg-primary hover:bg-green-700 text-white"
                 onClick={openEmailClient}
               >
                 Partner With Us
@@ -46,14 +46,7 @@ const Index = () => {
       </nav>
 
       {/* Hero Section */}
-      <section className="relative min-h-screen flex items-center justify-center overflow-hidden">
-        <div 
-          className="absolute inset-0 bg-cover bg-center bg-no-repeat"
-          style={{
-            backgroundImage: `url('/lovable-uploads/00f9c8cc-8b9a-4287-8bd1-9abd9b4105fd.png')`
-          }}
-        ></div>
-        <div className="absolute inset-0 bg-gradient-to-r from-amber-900/80 via-orange-800/70 to-yellow-700/60"></div>
+      <section className="relative min-h-screen flex items-center justify-center overflow-hidden bg-gradient-to-r from-green-900 via-green-800 to-green-700">
         
         <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
           <div className="max-w-4xl mx-auto">
@@ -65,13 +58,13 @@ const Index = () => {
             <h1 className="text-6xl md:text-7xl lg:text-8xl font-light mb-8 text-white leading-tight">
               Making
               <br />
-              <span className="text-amber-200 font-medium">Communities</span>
+              <span className="text-green-100 font-medium">Communities</span>
               <br />
               More Meaningful
             </h1>
             
             <p className="text-xl md:text-2xl mb-12 text-white/90 max-w-3xl mx-auto leading-relaxed font-light">
-              A female-led consultancy rooted in the values of dignity (<em className="text-amber-200">utu</em>), community resilience, 
+              A female-led consultancy rooted in the values of dignity (<em className="text-green-100">utu</em>), community resilience, 
               and human-centered solutions for displaced communities across East Africa and the Horn.
             </p>
             
@@ -107,12 +100,12 @@ const Index = () => {
         <div className="max-w-7xl mx-auto">
           <div className="grid lg:grid-cols-2 gap-16 items-center">
             <div>
-              <div className="inline-flex items-center gap-2 mb-6 px-3 py-1 bg-amber-100 text-amber-800 rounded-full text-sm font-medium">
+              <div className="inline-flex items-center gap-2 mb-6 px-3 py-1 bg-green-100 text-green-800 rounded-full text-sm font-medium">
                 <span>Who We Are</span>
               </div>
               <h2 className="text-5xl md:text-6xl font-light text-gray-900 mb-8 leading-tight">
                 Rooted in 
-                <span className="text-amber-600 font-medium">Humanity</span>
+                <span className="text-green-600 font-medium">Humanity</span>
               </h2>
               <p className="text-xl text-gray-600 leading-relaxed mb-8">
                 "Utu" — the Swahili word for humanity — represents our core philosophy: advancing compassionate, 
@@ -120,29 +113,29 @@ const Index = () => {
               </p>
             </div>
             <div className="relative">
-              <div className="aspect-square bg-gradient-to-br from-amber-100 to-orange-100 rounded-2xl"></div>
+              <div className="aspect-square bg-gradient-to-br from-green-100 to-green-200 rounded-2xl"></div>
             </div>
           </div>
           
           <div className="mt-16 space-y-12">
             <div className="grid md:grid-cols-3 gap-8">
               <div className="text-center">
-                <div className="w-16 h-16 bg-amber-100 rounded-full flex items-center justify-center mx-auto mb-4">
-                  <Users className="w-8 h-8 text-amber-600" />
+                <div className="w-16 h-16 bg-green-100 rounded-full flex items-center justify-center mx-auto mb-4">
+                  <Users className="w-8 h-8 text-green-600" />
                 </div>
                 <h3 className="text-xl font-semibold text-gray-900 mb-2">Lived Experience</h3>
                 <p className="text-gray-600">Centering refugee voices and community wisdom in every solution</p>
               </div>
               <div className="text-center">
-                <div className="w-16 h-16 bg-amber-100 rounded-full flex items-center justify-center mx-auto mb-4">
-                  <Target className="w-8 h-8 text-amber-600" />
+                <div className="w-16 h-16 bg-green-100 rounded-full flex items-center justify-center mx-auto mb-4">
+                  <Target className="w-8 h-8 text-green-600" />
                 </div>
                 <h3 className="text-xl font-semibold text-gray-900 mb-2">Evidence-Based Practice</h3>
                 <p className="text-gray-600">Grounded in research and proven methodologies that work</p>
               </div>
               <div className="text-center">
-                <div className="w-16 h-16 bg-amber-100 rounded-full flex items-center justify-center mx-auto mb-4">
-                  <Handshake className="w-8 h-8 text-amber-600" />
+                <div className="w-16 h-16 bg-green-100 rounded-full flex items-center justify-center mx-auto mb-4">
+                  <Handshake className="w-8 h-8 text-green-600" />
                 </div>
                 <h3 className="text-xl font-semibold text-gray-900 mb-2">Inclusive Development</h3>
                 <p className="text-gray-600">Fostering refugee resiliency and wellbeing through dignity</p>
@@ -161,10 +154,10 @@ const Index = () => {
                 between vision and implementation.
               </p>
               <div className="flex flex-wrap gap-3">
-                <Badge variant="secondary" className="bg-amber-50 text-amber-700 border-amber-200">20+ Years Experience</Badge>
-                <Badge variant="secondary" className="bg-amber-50 text-amber-700 border-amber-200">East Africa & Horn</Badge>
-                <Badge variant="secondary" className="bg-amber-50 text-amber-700 border-amber-200">Female-Led</Badge>
-                <Badge variant="secondary" className="bg-amber-50 text-amber-700 border-amber-200">Community-Centered</Badge>
+                <Badge variant="secondary" className="bg-green-50 text-green-700 border-green-200">20+ Years Experience</Badge>
+                <Badge variant="secondary" className="bg-green-50 text-green-700 border-green-200">East Africa & Horn</Badge>
+                <Badge variant="secondary" className="bg-green-50 text-green-700 border-green-200">Female-Led</Badge>
+                <Badge variant="secondary" className="bg-green-50 text-green-700 border-green-200">Community-Centered</Badge>
               </div>
             </div>
           </div>
@@ -175,11 +168,11 @@ const Index = () => {
       <section id="services" className="py-24 px-4 bg-white">
         <div className="max-w-7xl mx-auto">
           <div className="text-center mb-20">
-            <div className="inline-flex items-center gap-2 mb-6 px-3 py-1 bg-amber-100 text-amber-800 rounded-full text-sm font-medium">
+            <div className="inline-flex items-center gap-2 mb-6 px-3 py-1 bg-green-100 text-green-800 rounded-full text-sm font-medium">
               <span>What We Do</span>
             </div>
             <h2 className="text-5xl md:text-6xl font-light text-gray-900 mb-8 leading-tight">
-              Our <span className="text-amber-600 font-medium">Services</span>
+              Our <span className="text-green-600 font-medium">Services</span>
             </h2>
             <p className="text-xl text-gray-600 max-w-3xl mx-auto leading-relaxed">
               Comprehensive support across the humanitarian ecosystem, from strategic design to implementation
@@ -189,8 +182,8 @@ const Index = () => {
           <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
             <div className="group">
               <div className="bg-white rounded-2xl p-8 shadow-sm border hover:shadow-md transition-all duration-300 h-full">
-                <div className="w-12 h-12 bg-amber-100 rounded-xl flex items-center justify-center mb-6 group-hover:bg-amber-200 transition-colors">
-                  <Lightbulb className="w-6 h-6 text-amber-600" />
+                <div className="w-12 h-12 bg-green-100 rounded-xl flex items-center justify-center mb-6 group-hover:bg-green-200 transition-colors">
+                  <Lightbulb className="w-6 h-6 text-green-600" />
                 </div>
                 <h3 className="text-xl font-semibold text-gray-900 mb-4">Strategic Program Design & Evaluation</h3>
                 <p className="text-gray-600 leading-relaxed">
@@ -202,8 +195,8 @@ const Index = () => {
 
             <div className="group">
               <div className="bg-white rounded-2xl p-8 shadow-sm border hover:shadow-md transition-all duration-300 h-full">
-                <div className="w-12 h-12 bg-amber-100 rounded-xl flex items-center justify-center mb-6 group-hover:bg-amber-200 transition-colors">
-                  <Heart className="w-6 h-6 text-amber-600" />
+                <div className="w-12 h-12 bg-green-100 rounded-xl flex items-center justify-center mb-6 group-hover:bg-green-200 transition-colors">
+                  <Heart className="w-6 h-6 text-green-600" />
                 </div>
                 <h3 className="text-xl font-semibold text-gray-900 mb-4">Mental Health & Psychosocial Support</h3>
                 <p className="text-gray-600 leading-relaxed">
@@ -215,8 +208,8 @@ const Index = () => {
 
             <div className="group">
               <div className="bg-white rounded-2xl p-8 shadow-sm border hover:shadow-md transition-all duration-300 h-full">
-                <div className="w-12 h-12 bg-amber-100 rounded-xl flex items-center justify-center mb-6 group-hover:bg-amber-200 transition-colors">
-                  <Target className="w-6 h-6 text-amber-600" />
+                <div className="w-12 h-12 bg-green-100 rounded-xl flex items-center justify-center mb-6 group-hover:bg-green-200 transition-colors">
+                  <Target className="w-6 h-6 text-green-600" />
                 </div>
                 <h3 className="text-xl font-semibold text-gray-900 mb-4">Resource Mobilization & Fundraising</h3>
                 <p className="text-gray-600 leading-relaxed">
@@ -228,8 +221,8 @@ const Index = () => {
 
             <div className="group">
               <div className="bg-white rounded-2xl p-8 shadow-sm border hover:shadow-md transition-all duration-300 h-full">
-                <div className="w-12 h-12 bg-amber-100 rounded-xl flex items-center justify-center mb-6 group-hover:bg-amber-200 transition-colors">
-                  <Users className="w-6 h-6 text-amber-600" />
+                <div className="w-12 h-12 bg-green-100 rounded-xl flex items-center justify-center mb-6 group-hover:bg-green-200 transition-colors">
+                  <Users className="w-6 h-6 text-green-600" />
                 </div>
                 <h3 className="text-xl font-semibold text-gray-900 mb-4">Participatory Research & Engagement</h3>
                 <p className="text-gray-600 leading-relaxed">
@@ -241,8 +234,8 @@ const Index = () => {
 
             <div className="group">
               <div className="bg-white rounded-2xl p-8 shadow-sm border hover:shadow-md transition-all duration-300 h-full">
-                <div className="w-12 h-12 bg-amber-100 rounded-xl flex items-center justify-center mb-6 group-hover:bg-amber-200 transition-colors">
-                  <Handshake className="w-6 h-6 text-amber-600" />
+                <div className="w-12 h-12 bg-green-100 rounded-xl flex items-center justify-center mb-6 group-hover:bg-green-200 transition-colors">
+                  <Handshake className="w-6 h-6 text-green-600" />
                 </div>
                 <h3 className="text-xl font-semibold text-gray-900 mb-4">Capacity Building</h3>
                 <p className="text-gray-600 leading-relaxed">
@@ -254,8 +247,8 @@ const Index = () => {
 
             <div className="group">
               <div className="bg-white rounded-2xl p-8 shadow-sm border hover:shadow-md transition-all duration-300 h-full">
-                <div className="w-12 h-12 bg-amber-100 rounded-xl flex items-center justify-center mb-6 group-hover:bg-amber-200 transition-colors">
-                  <FileText className="w-6 h-6 text-amber-600" />
+                <div className="w-12 h-12 bg-green-100 rounded-xl flex items-center justify-center mb-6 group-hover:bg-green-200 transition-colors">
+                  <FileText className="w-6 h-6 text-green-600" />
                 </div>
                 <h3 className="text-xl font-semibold text-gray-900 mb-4">MEAL (Monitoring, Evaluation, Accountability & Learning)</h3>
                 <p className="text-gray-600 leading-relaxed">
@@ -272,11 +265,11 @@ const Index = () => {
       <section id="our-impact" className="py-24 px-4 bg-gray-50">
         <div className="max-w-7xl mx-auto">
           <div className="text-center mb-20">
-            <div className="inline-flex items-center gap-2 mb-6 px-3 py-1 bg-amber-100 text-amber-800 rounded-full text-sm font-medium">
+            <div className="inline-flex items-center gap-2 mb-6 px-3 py-1 bg-green-100 text-green-800 rounded-full text-sm font-medium">
               <span>Utu Impact in Action</span>
             </div>
             <h2 className="text-5xl md:text-6xl font-light text-gray-900 mb-8 leading-tight">
-              Our <span className="text-amber-600 font-medium">Impact</span>
+              Our <span className="text-green-600 font-medium">Impact</span>
             </h2>
             <p className="text-xl text-gray-600 max-w-3xl mx-auto leading-relaxed">
               Real partnerships, meaningful change, and lasting impact across East Africa and beyond
@@ -287,7 +280,7 @@ const Index = () => {
             <div className="bg-white rounded-2xl p-8 shadow-sm border hover:shadow-md transition-all duration-300">
               <div className="flex items-center justify-between mb-6">
                 <h3 className="text-xl font-semibold text-gray-900">Local NGOs (Kenya)</h3>
-                <Badge className="bg-amber-100 text-amber-800 border-amber-200">Research</Badge>
+                <Badge className="bg-green-100 text-green-800 border-green-200">Research</Badge>
               </div>
               <p className="text-gray-600 leading-relaxed">
                 Led participatory research on refugee youth mental health and integration challenges, 
@@ -298,7 +291,7 @@ const Index = () => {
             <div className="bg-white rounded-2xl p-8 shadow-sm border hover:shadow-md transition-all duration-300">
               <div className="flex items-center justify-between mb-6">
                 <h3 className="text-xl font-semibold text-gray-900">Resettlement Support Center (East Africa)</h3>
-                <Badge className="bg-amber-100 text-amber-800 border-amber-200">Durable Solutions</Badge>
+                <Badge className="bg-green-100 text-green-800 border-green-200">Durable Solutions</Badge>
               </div>
               <p className="text-gray-600 leading-relaxed">
                 Coordinated durable solutions casework for refugee families and unaccompanied minors, 
@@ -309,7 +302,7 @@ const Index = () => {
             <div className="bg-white rounded-2xl p-8 shadow-sm border hover:shadow-md transition-all duration-300">
               <div className="flex items-center justify-between mb-6">
                 <h3 className="text-xl font-semibold text-gray-900">Community Healing Workshops (Canada & Sweden)</h3>
-                <Badge className="bg-amber-100 text-amber-800 border-amber-200">MHPSS</Badge>
+                <Badge className="bg-green-100 text-green-800 border-green-200">MHPSS</Badge>
               </div>
               <p className="text-gray-600 leading-relaxed">
                 Designed and facilitated healing-centered, culturally anchored workshops for refugee and 
@@ -320,7 +313,7 @@ const Index = () => {
             <div className="bg-white rounded-2xl p-8 shadow-sm border hover:shadow-md transition-all duration-300">
               <div className="flex items-center justify-between mb-6">
                 <h3 className="text-xl font-semibold text-gray-900">Resource Mobilization for Refugee-Led Initiatives</h3>
-                <Badge className="bg-amber-100 text-amber-800 border-amber-200">Capacity Building</Badge>
+                <Badge className="bg-green-100 text-green-800 border-green-200">Capacity Building</Badge>
               </div>
               <p className="text-gray-600 leading-relaxed">
                 Supported refugee-led organizations and grassroots initiatives in identifying funding opportunities, 
@@ -331,7 +324,7 @@ const Index = () => {
             <div className="bg-white rounded-2xl p-8 shadow-sm border hover:shadow-md transition-all duration-300">
               <div className="flex items-center justify-between mb-6">
                 <h3 className="text-xl font-semibold text-gray-900">Youth Empowerment Programming (Sweden & Kenya)</h3>
-                <Badge className="bg-amber-100 text-amber-800 border-amber-200">Youth Development</Badge>
+                <Badge className="bg-green-100 text-green-800 border-green-200">Youth Development</Badge>
               </div>
               <p className="text-gray-600 leading-relaxed">
                 Delivered workshops, training, and mentorship for refugee youth, supporting personal agency, 
@@ -343,11 +336,11 @@ const Index = () => {
       </section>
 
       {/* Contact/CTA Section */}
-      <section className="py-24 px-4 bg-gradient-to-r from-amber-900 via-orange-800 to-yellow-700 text-white">
+      <section className="py-24 px-4 bg-gradient-to-r from-green-900 via-green-800 to-green-700 text-white">
         <div className="max-w-4xl mx-auto text-center">
           <h2 className="text-5xl md:text-6xl font-light mb-8 leading-tight">
             Ready to Create 
-            <span className="block text-amber-200 font-medium">Impact Together?</span>
+            <span className="block text-green-100 font-medium">Impact Together?</span>
           </h2>
           <p className="text-xl mb-12 text-white/90 max-w-2xl mx-auto leading-relaxed">
             Let's work together to design compassionate, ethical, and context-sensitive solutions 
@@ -376,11 +369,11 @@ const Index = () => {
       <footer className="py-16 px-4 bg-white border-t border-gray-100">
         <div className="max-w-7xl mx-auto">
           <div className="text-center mb-12">
-            <div className="flex items-center justify-center gap-3 mb-6">
+            <div className="flex items-center justify-center gap-4 mb-6">
               <img 
                 src="/lovable-uploads/1d99bc19-78e2-498d-bbd1-1d67c1908032.png" 
                 alt="Utu Impact Logo" 
-                className="w-10 h-10 object-contain"
+                className="w-12 h-12 object-contain"
               />
               <h3 className="text-2xl font-medium text-gray-900">Utu Impact</h3>
             </div>
