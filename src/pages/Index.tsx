@@ -54,17 +54,24 @@ const Index = () => {
               <span className="text-sm font-medium text-white">Advancing Humanity Through Dignity</span>
             </div>
             
-            <h1 className="text-6xl md:text-7xl lg:text-8xl font-light mb-8 text-white leading-tight">
-              Making
-              <br />
-              <span className="text-green-100 font-medium">Communities</span>
-              <br />
-              More Meaningful
-            </h1>
+            <div className="flex items-center justify-center gap-8 mb-8">
+              <img 
+                src="/lovable-uploads/050eba0b-0c05-463f-81c2-3198a2ba8fd8.png" 
+                alt="Utu Impact Logo" 
+                className="w-24 h-24 md:w-32 md:h-32 object-contain"
+              />
+              <h1 className="text-6xl md:text-7xl lg:text-8xl font-light text-white leading-tight">
+                Making
+                <br />
+                <span className="text-green-100 font-medium">Communities</span>
+                <br />
+                More Meaningful
+              </h1>
+            </div>
             
             <p className="text-xl md:text-2xl mb-12 text-white/90 max-w-3xl mx-auto leading-relaxed font-light">
               A female-led consultancy rooted in the values of dignity (<em className="text-green-100">utu</em>), community resilience, 
-              and human-centered solutions for displaced communities across East Africa and the Horn.
+              and human-centered solutions for communities across East Africa and the Horn of Africa.
             </p>
             
             <div className="flex flex-col sm:flex-row gap-6 justify-center">
