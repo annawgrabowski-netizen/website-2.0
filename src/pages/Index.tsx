@@ -21,13 +21,12 @@ const Index = () => {
       <nav className="fixed top-0 w-full bg-white/95 backdrop-blur-sm border-b border-gray-100 z-50">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="flex justify-between items-center h-16">
-            <div className="flex items-center gap-4">
+            <div className="flex items-center justify-center">
               <img 
-                src="/lovable-uploads/1d99bc19-78e2-498d-bbd1-1d67c1908032.png" 
+                src="/lovable-uploads/050eba0b-0c05-463f-81c2-3198a2ba8fd8.png" 
                 alt="Utu Impact Logo" 
-                className="w-12 h-12 object-contain"
+                className="w-20 h-20 object-contain"
               />
-              <span className="text-2xl font-medium text-gray-900">Utu Impact</span>
             </div>
             <div className="hidden md:flex items-center space-x-8">
               <a href="#about" className="text-gray-600 hover:text-gray-900 transition-colors">About</a>
