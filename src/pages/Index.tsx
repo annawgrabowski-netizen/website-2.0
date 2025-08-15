@@ -48,11 +48,11 @@ const Index = () => {
               <span className="text-sm font-medium text-white">Advancing Humanity Through Dignity</span>
             </div>
             
-            <div className="flex items-center justify-center gap-8 mb-8">
+            <div className="flex items-center justify-center gap-12 mb-8">
               <img 
                 src="/lovable-uploads/050eba0b-0c05-463f-81c2-3198a2ba8fd8.png" 
                 alt="Utu Impact Logo" 
-                className="w-32 h-32 md:w-40 md:h-40 lg:w-48 lg:h-48 object-contain"
+                className="w-48 h-48 md:w-56 md:h-56 lg:w-64 lg:h-64 object-contain"
               />
               <h1 className="text-6xl md:text-7xl lg:text-8xl font-light text-white leading-tight">
                 Making
