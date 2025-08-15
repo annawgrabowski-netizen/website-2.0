@@ -109,7 +109,7 @@ const Index = () => {
               </h2>
               <p className="text-xl text-gray-600 leading-relaxed mb-8">
                 "Utu" — the Swahili word for humanity — represents our core philosophy: advancing compassionate, 
-                ethical, and context-sensitive solutions for displaced communities.
+                ethical, and context-sensitive solutions for communities.
               </p>
             </div>
             <div className="relative">
@@ -379,7 +379,7 @@ const Index = () => {
             </div>
             <p className="text-gray-600 max-w-2xl mx-auto leading-relaxed">
               Advancing humanity through dignity, community resilience, and human-centered solutions 
-              for displaced communities across East Africa and the Horn.
+              for communities across East Africa and the Horn.
             </p>
           </div>
           <div className="pt-8 border-t border-gray-100 text-center">
