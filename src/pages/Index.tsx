@@ -331,6 +331,18 @@ const Index = () => {
                 social cohesion, and access to vocational opportunities.
               </p>
             </div>
+
+            <div className="bg-white rounded-2xl p-8 shadow-sm border hover:shadow-md transition-all duration-300">
+              <div className="flex items-center justify-between mb-6">
+                <h3 className="text-xl font-semibold text-gray-900">Strategic Advising & Finance</h3>
+                <Badge className="bg-green-100 text-green-800 border-green-200">Strategic Advising</Badge>
+              </div>
+              <p className="text-gray-600 leading-relaxed">
+                Provide strategic advising to NGOs and social enterprises to holistically strengthen finance and operations. 
+                Developed frameworks and tools to align finance functions with organizational objectives, enhance donor compliance, 
+                and optimize resource allocation for long-term sustainability.
+              </p>
+            </div>
           </div>
         </div>
       </section>
