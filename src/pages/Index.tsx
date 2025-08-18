@@ -65,7 +65,7 @@ const Index = () => {
             
             <p className="text-xl md:text-2xl mb-12 text-white/90 max-w-3xl mx-auto leading-relaxed font-light">
               A female-led consultancy rooted in the values of dignity (<em className="text-green-100">utu</em>), community resilience, 
-              and human-centered solutions for communities across East Africa and the Horn of Africa.
+              and human-centered solutions for communities across East Africa, the Horn of Africa, and beyond.
             </p>
             
             <div className="flex flex-col sm:flex-row gap-6 justify-center">
@@ -124,7 +124,7 @@ const Index = () => {
                   <Users className="w-8 h-8 text-green-600" />
                 </div>
                 <h3 className="text-xl font-semibold text-gray-900 mb-2">Lived Experience</h3>
-                <p className="text-gray-600">Centering refugee voices and community wisdom in every solution</p>
+                <p className="text-gray-600">Centering community voices and local wisdom in every solution</p>
               </div>
               <div className="text-center">
                 <div className="w-16 h-16 bg-green-100 rounded-full flex items-center justify-center mx-auto mb-4">
@@ -138,18 +138,18 @@ const Index = () => {
                   <Handshake className="w-8 h-8 text-green-600" />
                 </div>
                 <h3 className="text-xl font-semibold text-gray-900 mb-2">Inclusive Development</h3>
-                <p className="text-gray-600">Fostering refugee resiliency and wellbeing through dignity</p>
+                <p className="text-gray-600">Fostering community resiliency and wellbeing through dignity</p>
               </div>
             </div>
             
             <div className="bg-white rounded-2xl p-8 shadow-sm border">
               <p className="text-lg text-gray-700 leading-relaxed mb-6">
-                Utu Impact is a female-led consultancy specializing in designing and implementing refugee-focused 
+                Utu Impact is a female-led consultancy specializing in designing and implementing community-focused 
                 programs across East Africa and the Horn, with a strong emphasis on mental health, 
-                durable solutions, and systems change.
+                social impact, and systems change.
               </p>
               <p className="text-lg text-gray-700 leading-relaxed mb-6">
-                With deep experience in humanitarian operations, refugee programming and integration, and policy 
+                With deep experience in humanitarian operations, community programming and development, and policy 
                 engagement, we partner with NGOs, UN agencies, governments, and grassroots actors to bridge gaps 
                 between vision and implementation.
               </p>
@@ -188,7 +188,7 @@ const Index = () => {
                 <h3 className="text-xl font-semibold text-gray-900 mb-4">Strategic Program Design & Evaluation</h3>
                 <p className="text-gray-600 leading-relaxed">
                   Co-creating trauma-informed, rights-based programs that prioritize psychosocial, economic, 
-                  educational and legal wellbeing of refugees with adaptive M&E frameworks.
+                  educational and legal wellbeing of communities with adaptive M&E frameworks.
                 </p>
               </div>
             </div>
@@ -200,7 +200,7 @@ const Index = () => {
                 </div>
                 <h3 className="text-xl font-semibold text-gray-900 mb-4">Mental Health & Psychosocial Support</h3>
                 <p className="text-gray-600 leading-relaxed">
-                  Culturally grounded mental health interventions for refugees and marginalized groups, 
+                  Culturally grounded mental health interventions for communities and marginalized groups, 
                   including training, facilitation, and MHPSS integration.
                 </p>
               </div>
@@ -226,8 +226,8 @@ const Index = () => {
                 </div>
                 <h3 className="text-xl font-semibold text-gray-900 mb-4">Participatory Research & Engagement</h3>
                 <p className="text-gray-600 leading-relaxed">
-                  Inclusive research methods capturing refugee lived experiences, focus groups, 
-                  and participatory planning that elevates community wisdom.
+                  Inclusive research methods capturing community lived experiences, focus groups, 
+                  and participatory planning that elevates local wisdom and knowledge.
                 </p>
               </div>
             </div>
@@ -283,19 +283,19 @@ const Index = () => {
                 <Badge className="bg-green-100 text-green-800 border-green-200">Research</Badge>
               </div>
               <p className="text-gray-600 leading-relaxed">
-                Led participatory research on refugee youth mental health and integration challenges, 
+                Led participatory research on youth mental health and community integration challenges, 
                 producing actionable recommendations for improved services and policy advocacy.
               </p>
             </div>
 
             <div className="bg-white rounded-2xl p-8 shadow-sm border hover:shadow-md transition-all duration-300">
               <div className="flex items-center justify-between mb-6">
-                <h3 className="text-xl font-semibold text-gray-900">Resettlement Support Center (East Africa)</h3>
+                <h3 className="text-xl font-semibold text-gray-900">Community Support Center (East Africa)</h3>
                 <Badge className="bg-green-100 text-green-800 border-green-200">Durable Solutions</Badge>
               </div>
               <p className="text-gray-600 leading-relaxed">
-                Coordinated durable solutions casework for refugee families and unaccompanied minors, 
-                managed protection referrals, and facilitated stakeholder collaboration with IOM, UNHCR, and host governments.
+                Coordinated durable solutions casework for vulnerable families and unaccompanied minors, 
+                managed protection referrals, and facilitated stakeholder collaboration with international organizations and governments.
               </p>
             </div>
 
@@ -305,18 +305,18 @@ const Index = () => {
                 <Badge className="bg-green-100 text-green-800 border-green-200">MHPSS</Badge>
               </div>
               <p className="text-gray-600 leading-relaxed">
-                Designed and facilitated healing-centered, culturally anchored workshops for refugee and 
+                Designed and facilitated healing-centered, culturally anchored workshops for marginalized and 
                 Indigenous men, focusing on identity, resilience, and trauma recovery.
               </p>
             </div>
 
             <div className="bg-white rounded-2xl p-8 shadow-sm border hover:shadow-md transition-all duration-300">
               <div className="flex items-center justify-between mb-6">
-                <h3 className="text-xl font-semibold text-gray-900">Resource Mobilization for Refugee-Led Initiatives</h3>
+                <h3 className="text-xl font-semibold text-gray-900">Resource Mobilization for Community-Led Initiatives</h3>
                 <Badge className="bg-green-100 text-green-800 border-green-200">Capacity Building</Badge>
               </div>
               <p className="text-gray-600 leading-relaxed">
-                Supported refugee-led organizations and grassroots initiatives in identifying funding opportunities, 
+                Supported community-led organizations and grassroots initiatives in identifying funding opportunities, 
                 co-developing grant proposals, and securing institutional and community-based support.
               </p>
             </div>
@@ -327,7 +327,7 @@ const Index = () => {
                 <Badge className="bg-green-100 text-green-800 border-green-200">Youth Development</Badge>
               </div>
               <p className="text-gray-600 leading-relaxed">
-                Delivered workshops, training, and mentorship for refugee youth, supporting personal agency, 
+                Delivered workshops, training, and mentorship for marginalized youth, supporting personal agency, 
                 social cohesion, and access to vocational opportunities.
               </p>
             </div>
@@ -391,7 +391,7 @@ const Index = () => {
             </div>
             <p className="text-gray-600 max-w-2xl mx-auto leading-relaxed">
               Advancing humanity through dignity, community resilience, and human-centered solutions 
-              for communities across East Africa and the Horn.
+              for communities across East Africa, the Horn, and beyond.
             </p>
           </div>
           <div className="pt-8 border-t border-gray-100 text-center">
