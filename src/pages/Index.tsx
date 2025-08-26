@@ -104,7 +104,7 @@ const Index = () => {
                 <span>Who We Are</span>
               </div>
               <h2 className="text-5xl md:text-6xl font-light text-gray-900 mb-8 leading-tight">
-                Rooted in 
+                Rooted in{" "}
                 <span className="text-green-600 font-medium">Humanity</span>
               </h2>
               <p className="text-xl text-gray-600 leading-relaxed mb-8">
