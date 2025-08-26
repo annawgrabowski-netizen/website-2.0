@@ -307,7 +307,7 @@ const Index = () => {
 
             <div className="bg-white rounded-2xl p-8 shadow-sm border hover:shadow-md transition-all duration-300">
               <div className="flex items-center justify-between mb-6">
-                <h3 className="text-xl font-semibold text-gray-900">Community Support Center (East Africa)</h3>
+                <h3 className="text-xl font-semibold text-gray-900">Refugee Resettlement (East Africa)</h3>
                 <Badge className="bg-green-100 text-green-800 border-green-200">Durable Solutions</Badge>
               </div>
               <p className="text-gray-600 leading-relaxed">
