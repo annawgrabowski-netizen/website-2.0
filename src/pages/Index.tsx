@@ -1,7 +1,7 @@
 import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
-import { Heart, Users, Globe, Lightbulb, Target, Handshake, FileText, Settings } from "lucide-react";
+import { Heart, Users, Globe, Lightbulb, Target, Handshake, FileText, Settings, DollarSign, TrendingUp } from "lucide-react";
 
 const Index = () => {
   const scrollToImpactSection = () => {
@@ -173,6 +173,30 @@ const Index = () => {
           </div>
 
           <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+            <div className="group">
+              <div className="bg-white rounded-2xl p-8 shadow-sm border hover:shadow-md transition-all duration-300 h-full">
+                <div className="w-12 h-12 bg-green-100 rounded-xl flex items-center justify-center mb-6 group-hover:bg-green-200 transition-colors">
+                  <TrendingUp className="w-6 h-6 text-green-600" />
+                </div>
+                <h3 className="text-xl font-semibold text-gray-900 mb-4">Business Strategy & Organizational Development</h3>
+                <p className="text-gray-600 leading-relaxed">
+                  Designing adaptive strategies that align vision with practice, we help organizations clarify priorities, strengthen governance, and improve operational efficiency. Through co-created roadmaps, change management, and strategic foresight, we support partners to innovate, scale impact, and build systems that are both values-driven and results-oriented.
+                </p>
+              </div>
+            </div>
+
+            <div className="group">
+              <div className="bg-white rounded-2xl p-8 shadow-sm border hover:shadow-md transition-all duration-300 h-full">
+                <div className="w-12 h-12 bg-green-100 rounded-xl flex items-center justify-center mb-6 group-hover:bg-green-200 transition-colors">
+                  <DollarSign className="w-6 h-6 text-green-600" />
+                </div>
+                <h3 className="text-xl font-semibold text-gray-900 mb-4">Financial Management & Sustainability</h3>
+                <p className="text-gray-600 leading-relaxed">
+                  Building resilient financial systems for organizations and community initiatives through transparent budgeting, financial planning, and risk management. We support partners with grant compliance, financial reporting, and sustainable resource allocation strategies that ensure long-term impact and accountability.
+                </p>
+              </div>
+            </div>
+
             <div className="group">
               <div className="bg-white rounded-2xl p-8 shadow-sm border hover:shadow-md transition-all duration-300 h-full">
                 <div className="w-12 h-12 bg-green-100 rounded-xl flex items-center justify-center mb-6 group-hover:bg-green-200 transition-colors">
