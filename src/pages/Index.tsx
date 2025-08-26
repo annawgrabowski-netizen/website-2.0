@@ -109,7 +109,7 @@ const Index = () => {
               </h2>
               <p className="text-xl text-gray-600 leading-relaxed mb-8">
                 "Utu" — the Swahili word for humanity — represents our core philosophy: advancing compassionate, 
-                ethical, and context-sensitive solutions for communities.
+                ethical, and context-sensitive solutions for communities. We translate our expertise into practical insights, tools, and strategies that help our partners design and implement impactful solutions. Utu Impact advises NGOs, international organizations, companies, foundations, and governments on how to foster meaningful change—strengthening communities, advancing equity, and creating systems that reflect our shared humanity.
               </p>
             </div>
             <div className="relative">
@@ -144,14 +144,7 @@ const Index = () => {
             
             <div className="bg-white rounded-2xl p-8 shadow-sm border">
               <p className="text-lg text-gray-700 leading-relaxed mb-6">
-                Utu Impact is a female-led consultancy specializing in designing and implementing community-focused 
-                programs across East Africa and the Horn, with a strong emphasis on mental health, 
-                social impact, and systems change.
-              </p>
-              <p className="text-lg text-gray-700 leading-relaxed mb-6">
-                With deep experience in humanitarian operations, community programming and development, and policy 
-                engagement, we partner with NGOs, UN agencies, governments, and grassroots actors to bridge gaps 
-                between vision and implementation.
+                Utu Impact is a female-led consultancy that delivers innovative, people-centered solutions across diverse sectors. We specialize in business strategy, finance, program design, MEAL, and organizational development, with a strong emphasis on social impact, mental health, and systems change. With extensive experience spanning humanitarian operations, community development, and corporate consulting, we advise NGOs, UN agencies, governments, companies, and foundations on how to align vision with effective implementation.
               </p>
               <div className="flex flex-wrap gap-3">
                 <Badge variant="secondary" className="bg-green-50 text-green-700 border-green-200">20+ Years Experience</Badge>
