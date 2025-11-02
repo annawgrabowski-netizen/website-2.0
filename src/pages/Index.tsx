@@ -410,6 +410,9 @@ const Index = () => {
               Advancing humanity through dignity, community resilience, and human-centered solutions 
               for communities across East Africa, the Horn, and beyond.
             </p>
+            <p className="text-gray-900 font-medium mt-4">
+              Contact us: <a href="mailto:hello@utuimpact.com" className="text-green-600 hover:text-green-700 transition-colors">hello@utuimpact.com</a>
+            </p>
           </div>
           <div className="pt-8 border-t border-gray-100 text-center">
             <p className="text-sm text-gray-500">
