@@ -36,7 +36,7 @@ const Index = () => {
             {/* Logo */}
             <div className="flex items-center space-x-3">
               <img 
-                src="/lovable-uploads/1d99bc19-78e2-498d-bbd1-1d67c1908032.png" 
+                src="/utu-assets/1d99bc19-78e2-498d-bbd1-1d67c1908032.png" 
                 alt="Utu Impact Logo" 
                 className="w-8 h-8 lg:w-10 lg:h-10 object-contain"
               />
@@ -166,7 +166,7 @@ const Index = () => {
               <div className="relative">
                 <div className="absolute inset-0 bg-green-400/20 rounded-full blur-3xl"></div>
                 <img 
-                  src="/lovable-uploads/050eba0b-0c05-463f-81c2-3198a2ba8fd8.png" 
+                  src="/utu-assets/050eba0b-0c05-463f-81c2-3198a2ba8fd8.png" 
                   alt="Utu Impact Logo" 
                   className="relative w-48 h-48 sm:w-64 sm:h-64 md:w-80 md:h-80 lg:w-96 lg:h-96 object-contain drop-shadow-2xl"
                 />
@@ -497,7 +497,7 @@ const Index = () => {
           <div className="text-center mb-10 lg:mb-16">
             <div className="flex items-center justify-center gap-3 lg:gap-4 mb-4 lg:mb-6">
               <img 
-                src="/lovable-uploads/1d99bc19-78e2-498d-bbd1-1d67c1908032.png" 
+                src="/utu-assets/1d99bc19-78e2-498d-bbd1-1d67c1908032.png" 
                 alt="Utu Impact Logo" 
                 className="w-10 h-10 sm:w-12 sm:h-12 lg:w-14 lg:h-14 object-contain"
               />
