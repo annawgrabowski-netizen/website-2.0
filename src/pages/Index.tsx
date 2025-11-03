@@ -200,11 +200,11 @@ const Index = () => {
               </p>
             </div>
             <div className="relative order-1 lg:order-2">
-              <div className="aspect-square rounded-2xl lg:rounded-3xl shadow-xl overflow-hidden">
+              <div className="aspect-square rounded-2xl lg:rounded-3xl shadow-xl overflow-hidden bg-gradient-to-br from-green-50 to-white flex items-center justify-center p-8 lg:p-12">
                 <img 
-                  src="https://images.unsplash.com/photo-1488521787991-ed7bbaae773c?q=80&w=1200&auto=format&fit=crop"
-                  alt="Community gathering representing humanity and connection"
-                  className="w-full h-full object-cover"
+                  src="/utu-assets/1d99bc19-78e2-498d-bbd1-1d67c1908032.png"
+                  alt="Utu Impact Logo"
+                  className="w-full h-full object-contain"
                 />
               </div>
               <div className="absolute -bottom-4 -left-4 lg:-bottom-6 lg:-left-6 w-24 h-24 lg:w-32 lg:h-32 bg-green-600/10 rounded-full blur-2xl"></div>
